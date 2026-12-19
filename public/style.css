@@ -5,8 +5,8 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #f3f6fa;
-  color: #243247;
+  background: #ffeef4;
+  color: #5a2a42;
 }
 
 .container {
@@ -16,14 +16,15 @@ body {
 
 h1, h2 {
   text-align: center;
+  color: #b8456f;
 }
 
 .current-section, .container > section:last-child {
-  background: white;
+  background: #fff8fb;
   padding: 24px;
   margin: 24px 0;
-  border-radius: 10px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(214, 120, 160, 0.18);
 }
 
 .weather-cards {
@@ -37,8 +38,8 @@ h1, h2 {
   max-width: 260px;
   padding: 18px;
   text-align: center;
-  background: #eaf2fb;
-  border-radius: 8px;
+  background: #ffd9e6;
+  border-radius: 12px;
 }
 
 .card p {
@@ -49,7 +50,7 @@ h1, h2 {
 
 .muted {
   text-align: center;
-  color: #667085;
+  color: #8a5a6e;
 }
 
 button {
@@ -57,11 +58,15 @@ button {
   margin: 18px auto 0;
   padding: 12px 24px;
   border: 0;
-  border-radius: 6px;
-  background: #2463a6;
+  border-radius: 999px;
+  background: #b8456f;
   color: white;
   font-size: 1rem;
   cursor: pointer;
+}
+
+button:hover {
+  background: #a03a60;
 }
 
 button:disabled {
@@ -86,12 +91,12 @@ table {
 
 th, td {
   padding: 12px;
-  border-bottom: 1px solid #e4e7ec;
+  border-bottom: 1px solid #f6cadb;
   text-align: center;
 }
 
 th {
-  background: #eaf2fb;
+  background: #ffd9e6;
 }
 
 @media (max-width: 560px) {
